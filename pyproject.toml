@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evomind"
+version = "1.0.0"
+description = "A zero-dependency, continuously trainable AI assistant with a Humility Engine"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "HowardQian0614" }]
+dependencies = []
+
+[project.scripts]
+evomind = "evomind.cli:main"
+
+[tool.setuptools]
+packages = ["evomind"]
