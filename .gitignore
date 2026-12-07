@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+*.tmp
+# 本地 OAuth 授权临时文件（仅用于维护者推送）
+.oauth_*
